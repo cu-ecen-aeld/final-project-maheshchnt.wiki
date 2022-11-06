@@ -62,3 +62,6 @@ Abijith A- Firmware Engineer with focus on Embedded Systems - ([abaa3023@colorad
  * [Adafruit PIR](https://www.adafruit.com/product/189) motion sensor integration with Raspberry pi
  * Developing driver for [Adafruit PIR](https://www.adafruit.com/product/189) motion sensor
  * Developing client/server application
+
+# Schedule Page
+The schedule page can be found at [Schedule](https://github.com/cu-ecen-aeld/final-project-jordicrosmompart/wiki/Schedule)

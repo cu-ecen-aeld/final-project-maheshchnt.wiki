@@ -64,4 +64,4 @@ Abijith A- Firmware Engineer with focus on Embedded Systems - ([abaa3023@colorad
  * Developing client/server application
 
 # Schedule Page
-Please refer [Schedule](https://github.com/cu-ecen-aeld/final-project-maheshchnt/wiki/wiki/Schedule) to track project schedule. 
+Please refer [Schedule](https://github.com/cu-ecen-aeld/final-project-maheshchnt/wiki/Schedule) to track project schedule. 

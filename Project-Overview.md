@@ -42,8 +42,11 @@ A wide range of topics discussed in the classroom shall be leveraged to develop 
 * Customizing buildroot target build system
 
 # New Content
+* Handling GPIO interface through Linux kernel module
+* Interfacing with Camera drivers 
 
 # Shared Material
+Camera capture code from Professor Sam Siewert, RTES and EMVIA course.
 
 # Source Code Organization
 

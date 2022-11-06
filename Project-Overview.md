@@ -14,8 +14,6 @@ The goals for the project are listed below:
 * Developing the client application to detect the motion sensor activity and capture the images from camera which are then transferred to the client.
 * Developing the server application to send commands to the client to capture and transmit the images.  
 
-## Stretch Goals
-
 ## Project Motivations
 
 ## Block Diagram

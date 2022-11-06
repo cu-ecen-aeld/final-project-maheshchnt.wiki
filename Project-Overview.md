@@ -1,5 +1,5 @@
 # Overview
-The project aims to create a Linux distribution using buildroot which implements a security alarm system by integrating a camera and PIR sensor in Raspbery Pi.
+The project aims to create a Linux distribution using buildroot which implements a security alarm system by integrating a camera and PIR sensor in Raspberry Pi.
 
 ## Main Goals
 

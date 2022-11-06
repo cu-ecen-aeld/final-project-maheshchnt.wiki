@@ -62,7 +62,7 @@ Mahesh Gudipati - Embedded Firmware Engineer - ([magu6520@colorado.edu](mailto:m
 Abijith A- Firmware Engineer with focus on Embedded Systems - ([abaa3023@colorado.edu](mailto:abaa3023@colorado.edu)):
  * [Adafruit PIR](https://www.adafruit.com/product/189) motion sensor integration with Raspberry pi
  * Developing driver for [Adafruit PIR](https://www.adafruit.com/product/189) motion sensor
- * Developing client/server application
+ * Developing client/server socket application
 
 # Schedule Page
 Please refer [Schedule](https://github.com/cu-ecen-aeld/final-project-maheshchnt/wiki/Schedule) to track project schedule. 

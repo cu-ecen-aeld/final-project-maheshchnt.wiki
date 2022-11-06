@@ -1,4 +1,4 @@
-# Project Backlog
+[Buildroot setup on Raspberry Pi server](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/1)# Project Backlog
 
 <html>
 <body>
@@ -6,8 +6,8 @@
 
 Target Milestone | Status | Owner | Issue Link
 -- | -- | -- | --
-Sprint 1 | ❌ | Mahesh Gudipati | Buildroot setup on Raspberry Pi server
-Sprint 1 | ❌ | Abijith A | PIR sensor integration with Raspberry pi
+Sprint 1 | ❌ | Mahesh Gudipati | [Buildroot setup on Raspberry Pi server](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/1)
+Sprint 1 | ❌ | Abijith A | [PIR sensor integration with Raspberry pi ](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/2)
 
 <!--EndFragment-->
 </body>

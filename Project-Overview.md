@@ -1,6 +1,18 @@
 # Overview
 
-## Required Goals
+## Main Goals
+
+The goals for the project are listed below:
+
+* Retargeting the Buildroot Image for Raspberry pi with the following packages 
+  * Wireless LAN package for internet services
+  * Dropbear for ssh services
+
+* Tailoring the aesd socket application to transfer the across the wire.
+* Integrating [Adafruit PIR](https://www.adafruit.com/product/189) motion sensor with Raspberry pi.
+* Integrating Logitech C270 camera with Raspberry pi.
+* Developing the client application to detect the motion sensor activity and capture the images from camera which are then transferred to the client.
+* Developing the server application to send commands to the client to capture and transmit the images.  
 
 ## Stretch Goals
 
@@ -10,11 +22,24 @@
 
 # Target Build System
 
+Buildroot shall be used on the Raspberry pi to run client side application and Ubuntu distribution shall be used on the server side to interact with client.
+
 # Hardware Platform
+
+A single Raspberry pi 3B shall be used to run the client application which interacts with server which is a PC that runs on Ubuntu. The client hardware shall be integrated with [Adafruit PIR](https://www.adafruit.com/product/189) motion sensor and Logitech C270 camera. 
 
 # Open Source Projects Used
 
+The following open source projects will be used to build the final project:
+* [Buildroot](https://buildroot.org/) on Raspberry pi to run client application. 
+* [Ubuntu](https://ubuntu.com/) on PC to interact with client application.
+
 # Previously Discussed Content
+A wide range of topics discussed in the classroom shall be leveraged to develop this project and they include
+* Threads, synchronization schemes-Mutex, semaphore
+* Timers, sockets, file operations
+* Character driver
+* Customizing buildroot target build system
 
 # New Content
 
@@ -23,3 +48,12 @@
 # Source Code Organization
 
 # Group Overview
+Mahesh Gudipati - Embedded Firmware Engineer - ([magu6520@colorado.edu](mailto:magu6520@colorado.edu))
+ * Buildroot environment bringup
+ * Integrating Logitech C270 driver with Raspberry pi
+ * Developing application to detect the sensor activity and capture the pictures from camera
+
+Abijith A- Firmware Engineer with focus on Embedded Systems - ([abaa3023@colorado.edu](mailto:abaa3023@colorado.edu)):
+ * [Adafruit PIR](https://www.adafruit.com/product/189) motion sensor integration with Raspberry pi
+ * Developing driver for [Adafruit PIR](https://www.adafruit.com/product/189) motion sensor
+ * Developing client/server application

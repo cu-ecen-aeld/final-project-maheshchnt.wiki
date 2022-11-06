@@ -47,6 +47,10 @@ A wide range of topics discussed in the classroom shall be leveraged to develop 
 
 # Source Code Organization
 
+Buildroot image for Raspberry pi will be hosted [here](https://github.com/cu-ecen-aeld/final-project-maheshchnt)
+
+Source code and other shared test scripts will be hosted [here](https://github.com/cu-ecen-aeld/final-project-abaa3023)
+
 # Group Overview
 Mahesh Gudipati - Embedded Firmware Engineer - ([magu6520@colorado.edu](mailto:magu6520@colorado.edu))
  * Buildroot environment bringup

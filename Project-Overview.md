@@ -16,7 +16,9 @@ The goals for the project are listed below:
 * Developing the server application to send commands to the client to capture and transmit the images.  
 
 ## Project Motivations
+This project is intended to demonstrate the concepts that we have learned throughout the course. We have tried to implement it such that we can gain a deeper understanding of the topics covered as a part of ECEN 5013 Advanced Embedded Software Development. For the project, we take away concepts such as socket communication, Buildroot setup, cross-compilation, and Linux drivers.
 
+Furthermore, through the course of this project, we plan to implement GPIO drivers and integrate a camera with the help of UVC APIs. This supports our motivation to learn these newer concepts.
 ## Block Diagram
 ![Block Diagram](https://user-images.githubusercontent.com/89665917/200203249-ee382bff-62ee-40b4-b54b-ead61508415d.jpg)
 # Target Build System

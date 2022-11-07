@@ -18,7 +18,7 @@ The goals for the project are listed below:
 ## Project Motivations
 
 ## Block Diagram
-
+![Block Diagram](https://user-images.githubusercontent.com/89665917/200203249-ee382bff-62ee-40b4-b54b-ead61508415d.jpg)
 # Target Build System
 
 Buildroot shall be used on the Raspberry pi to run client side application and Ubuntu distribution shall be used on the server side to interact with client.

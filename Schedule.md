@@ -1,4 +1,4 @@
-[Buildroot setup on Raspberry Pi server](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/1)# Project Backlog
+# Project Backlog
 
 <html>
 <body>

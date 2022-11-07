@@ -20,7 +20,7 @@ This project is intended to demonstrate the concepts that we have learned throug
 
 Furthermore, through the course of this project, we plan to implement GPIO driver and integrate a camera with the help of UVC APIs. This supports our motivation to learn these newer concepts.
 ## Block Diagram
-![Block diagram](https://user-images.githubusercontent.com/89665917/200204349-1615431c-e10c-40f3-bc35-94bdff970792.jpg)
+![Block diagram](https://user-images.githubusercontent.com/89665917/200204572-6941b620-2cba-498e-b2ca-bc13d123f597.jpg)
 # Target Build System
 
 Buildroot shall be used on the Raspberry pi to run client side application and Ubuntu distribution shall be used on the server side to interact with client.

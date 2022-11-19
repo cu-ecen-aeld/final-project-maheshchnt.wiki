@@ -8,7 +8,7 @@ Target Milestone | Status | Owner | Issue Link
 -- | -- | -- | --
 Sprint 1 | ✔️ | Mahesh Gudipati | [Buildroot setup on Raspberry Pi server](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/1)
 Sprint 1 | ✔️ | Abijith A | [PIR sensor integration with Raspberry pi](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/2)
-Sprint 2 | ➕ | Mahesh Gudipati | [Camera integration with Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/4)
+Sprint 2 | ✔️ | Mahesh Gudipati | [Camera integration with Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/4)
 Sprint 2 | ➕ | Abijith A | [Implement driver as kernel module and TCP/IP socket connection](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/3)
 
 <!--EndFragment-->

@@ -11,7 +11,7 @@ Sprint 1 | ✔️ | Abijith A | [PIR sensor integration with Raspberry pi](https
 Sprint 2 | ✔️ | Mahesh Gudipati | [Camera integration with Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/4)
 Sprint 2 | ➕ | Abijith A | [Implement driver as kernel module and TCP/IP socket connection](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/3)
 Sprint 3 | ➕ | Mahesh Gudipati | [Implementing client application to capture frames from camera and transmit to server](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/5)
-Sprint 3 | ➕ | Abijith A | [Complete TCP/IP socket connection and test application](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/3)
+Sprint 3 | ➕ | Abijith A | [Complete TCP/IP socket connection and test application](https://github.com/cu-ecen-aeld/final-project-maheshchnt/issues/6)
 
 <!--EndFragment-->
 </body>

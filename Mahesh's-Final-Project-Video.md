@@ -6,9 +6,12 @@ See [here](https://drive.google.com/file/d/1qvAF2kzjzp6TBCU78bPtWpcFbccf5_iX/vie
 
 The video demonstrates:
 
-Setup of widget X
-Connect to widget X using widget Y
-Show feature Z of Widget X
+1. Project Overview
+2. Block diagrams of Client/server applications.
+3. My Contributions
+4. Challenges faced and Key learnings
+5. Setup and Working of the Server
+6. Demo of the project
 
 # Challenges
 My most difficult challenge when implementing this project were:
